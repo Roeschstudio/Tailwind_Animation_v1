@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.grid-background {
+  background-image: linear-gradient(rgba(30, 30, 40, 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 30, 40, 0.5) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.monaco-editor-container {
+  border: 1px solid #374151;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+}
+
+.glow-cyan:hover {
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.5);
+}
